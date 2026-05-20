@@ -1,5 +1,5 @@
 [README (2).md](https://github.com/user-attachments/files/28061541/README.2.md)
-# Zdravo, ja sam Dino Poljić 👋
+Dino Poljić
 
 Učenik Srednje elektrotehnička škole u Tuzli, smjer **Tehničar računarstva**. Zanimaju me programiranje i elektronika.
 
@@ -31,13 +31,6 @@ Sadrži **Start**, **Stop**, **Pause** i **Lap** funkcije.
 
 ---
 
-## 📊 GitHub statistike
-
-![Dino's GitHub stats](https://github-readme-stats.vercel.app/api?username=poljicdino&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=poljicdino&layout=compact&theme=tokyonight&hide_border=true)
-
----
 
 ## 📬 Kontakt
 
