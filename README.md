@@ -1,5 +1,6 @@
 [README (2).md](https://github.com/user-attachments/files/28061541/README.2.md)
-Dino Poljić
+
+**Dino Poljić**
 
 Učenik Srednje elektrotehnička škole u Tuzli, smjer **Tehničar računarstva**. Zanimaju me programiranje i elektronika.
 
